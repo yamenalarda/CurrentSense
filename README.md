@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/currentsense-demo.gif" width="100%" alt="CurrentSense demo">
+</p>
+
 # CurrentSense
 
 **Created and developed by Yamen Arada.**
