@@ -1,6 +1,6 @@
-<!-- Project demo -->
+<!-- Project demo: shallow, center-cropped banner -->
 <p align="center">
-  <img src="assets/currentsense-demo.gif" height="150" alt="CurrentSense app demonstration">
+  <img src="assets/currentsense-demo.gif" width="100%" height="110" style="object-fit: cover; object-position: center;" alt="CurrentSense app demonstration">
 </p>
 
 <h1 align="center">CurrentSense</h1>
