@@ -7,14 +7,14 @@
 
 <p align="center">
   <strong>Created and developed by Yamen Arada</strong><br>
-  An experimental iPhone magnetic-field exploration app.
+  An experimental iPhone magnetic field exploration app.
 </p>
 
-CurrentSense uses the iPhone's built-in magnetometer to explore magnetic-field changes near electrical cables.
+CurrentSense uses the iPhone's built in magnetometer to explore magnetic field changes near electrical cables.
 
-- **DC mode:** displays magnetic-field change and only estimates current when a configured estimation method and signal-quality checks permit it.
-- **AC mode:** qualitatively indicates AC magnetic-field activity as Detected / Not detected with a relative strength category. It does **not** display a numeric AC-current estimate.
-- **Interface:** a glass-style measurement circle, simple AC/DC selection, compact readings, and optional sound feedback.
+- **DC mode:** displays magnetic field change and only estimates current when a configured estimation method and signal quality checks permit it.
+- **AC mode:** qualitatively indicates AC magnetic field activity as Detected / Not detected with a relative strength category. It does **not** display a numeric AC current estimate.
+- **Interface:** a glass style measurement circle, simple AC/DC selection, compact readings, and optional sound feedback.
 
 ## App screenshots
 
