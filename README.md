@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/currentsense-demo.gif" width="100%" height="180" style="object-fit: cover; display: block;" alt="CurrentSense demo">
+  <img src="assets/currentsense-demo.gif" width="100%" alt="CurrentSense demo">
 </p>
 
 # CurrentSense
