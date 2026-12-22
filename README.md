@@ -1,16 +1,30 @@
+<!-- Project demo -->
 <p align="center">
-  <img src="assets/currentsense-demo.gif" width="100%" alt="CurrentSense demo">
+  <img src="assets/currentsense-demo.gif" height="150" alt="CurrentSense app demonstration">
 </p>
 
-# CurrentSense
+<h1 align="center">CurrentSense</h1>
 
-**Created and developed by Yamen Arada.**
+<p align="center">
+  <strong>Created and developed by Yamen Arada</strong><br>
+  An experimental iPhone magnetic-field exploration app.
+</p>
 
-CurrentSense is a minimal iPhone app that uses the iPhone's built-in magnetometer to explore magnetic-field changes near electrical cables.
+CurrentSense uses the iPhone's built-in magnetometer to explore magnetic-field changes near electrical cables.
 
 - **DC mode:** displays magnetic-field change and only estimates current when a configured estimation method and signal-quality checks permit it.
 - **AC mode:** qualitatively indicates AC magnetic-field activity as Detected / Not detected with a relative strength category. It does **not** display a numeric AC-current estimate.
 - **Interface:** a glass-style measurement circle, simple AC/DC selection, compact readings, and optional sound feedback.
+
+## App screenshots
+
+<p align="center">
+  <img src="assets/WhatsApp%20Image%202026-12-22%20at%207.18.42%20PM%20(1).jpeg" width="30%" alt="CurrentSense AC magnetic activity detection screen">
+  &nbsp;
+  <img src="assets/WhatsApp%20Image%202026-12-22%20at%207.18.42%20PM.jpeg" width="30%" alt="CurrentSense DC current estimation screen">
+  &nbsp;
+  <img src="assets/WhatsApp%20Image%202026-12-22%20at%207.18.42%20PM%20(2).jpeg" width="30%" alt="CurrentSense DC measurement screen">
+</p>
 
 > **Safety notice:** CurrentSense is an experimental magnetic-field tool, not a safety instrument. AC mode detects magnetic-field activity, not voltage. A detected field does not prove a conductor is live, and no detection does not prove that it is safe. Never use this app in place of a certified voltage tester, multimeter, or clamp meter.
 
@@ -89,6 +103,6 @@ See [docs/SCIENCE.md](CurrentSense/docs/SCIENCE.md). Sensor sampling and filteri
 
 ## License
 
-This project is distributed under the **GNU General Public License v3.0 (GPL-3.0)**. See [LICENSE](LICENSE) for the full terms.
+This project is distributed under the **MIT License**. See [LICENSE](LICENSE) for the full terms.
 
 Copyright (c) 2026 Yamen Arada.
