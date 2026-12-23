@@ -1,9 +1,11 @@
 <!-- Project demo: shallow, center-cropped banner -->
+
+
+<h1 align="center">CurrentSense</h1>
+
 <p align="center">
   <img src="assets/currentsense-demo.gif" width="100%" height="100" style="object-fit: cover; object-position: center;" alt="CurrentSense app demonstration">
 </p>
-
-<h1 align="center">CurrentSense</h1>
 
 <p align="center">
   <strong>Created and developed by Yamen Arada</strong><br>
